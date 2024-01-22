@@ -10,8 +10,9 @@ The LwDITA Subcommittee (SC) meets every second Monday at 1 PM - 2 PM ET. Meetin
 
 **Regrets:** 
 
-1. **Approve minutes from previous business meeting**
-   * [19 November 2023](https://lists.oasis-open.org/archives/dita-lightweight-dita/202312/msg00000.html) (Giffin, 10 December 2023)
+1. **Approve minutes from previous business meetings**
+   * [27 November 2023](https://lists.oasis-open.org/archives/dita-lightweight-dita/202311/msg00003.html) (Aubin, 27 November 2023)
+   * [13 November 2023](https://lists.oasis-open.org/archives/dita-lightweight-dita/202312/msg00000.html) (Giffin, 10 December 2023)
 
 1. **Announcements**
 

@@ -1,6 +1,8 @@
 # Current action items
  * **26 June 2023**
- * Collect information sources and discussion forums on LwDITA (Dana) **IN PROGRESS**
+   * Collect information sources and discussion forums on LwDITA (Dana) **IN PROGRESS**
  * **30 October 2023**
- * Turn decision on @compact into spec text (Frank)
- * Attribute lists in MDITA, handling \<example\> (Frank)
+   * Turn decision on @compact into spec text (Frank)
+   * Attribute lists in MDITA, handling \<example\> (Frank)
+ * **27 November 2023**
+   * Check back with Jarno on GitHub regarding \@data (ref. \@compact decision) (Mark) **IN PROGRESS**

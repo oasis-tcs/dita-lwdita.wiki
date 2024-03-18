@@ -25,7 +25,7 @@ The LwDITA Subcommittee (SC) meets every second Monday at 1 PM - 2 PM ET. Meetin
 
 ## Helpful Links
 
-Please see [https://github.com/oasis-tcs/dita/wiki/Helpful-links](https://github.com/oasis-tcs/dita/wiki/Helpful-links) for links that apply to both, the DITA TC and LwDITA SC.
+Please see the [DITA TC "Helpful Links" page](https://github.com/oasis-tcs/dita/wiki/Helpful-links) for links that apply to both, the DITA TC and LwDITA SC.
 
 - **LwDITA SC Home at OASIS**
   - [Public page](https://www.oasis-open.org/committees/tc_home.php?wg_abbrev=dita-lightweight-dita)

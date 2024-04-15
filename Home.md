@@ -6,12 +6,10 @@ The LwDITA Subcommittee (SC) meets every second Monday at 1 PM - 2 PM ET. Meetin
 
 ## Agenda, 15 April 2024
 
-*(in progress)*
-
 **Regrets:** 
 
 1. **Approve minutes from previous business meetings**
-   No pending minutes.
+   * Upload of last meeting minutes pending, because of OASIS relaunch.
 
 1. **Announcements**
 

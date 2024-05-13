@@ -4,7 +4,7 @@ This is the official wiki for the OASIS Lightweight DITA SC, a subcommittee of t
 
 The LwDITA Subcommittee (SC) meets every second Monday at 1 PM - 2 PM ET. Meetings are open to members and observers of the LwDITA SC. The LwDITA SC meets on a [Teams call](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MWJjY2JkM2UtZjg5OS00YjA5LWE4MzctNDFiMGJmN2E1YTY5%40thread.v2/0?context=%7b%22Tid%22%3a%22d9662eb9-ad98-4e74-a8a2-04ed5d544db6%22%2c%22Oid%22%3a%2265b0681e-4b76-49c9-81ae-14044cd06e3d%22%7d), and the details of the Teams meeting are stored in an [OASIS action item](https://www.oasis-open.org/apps/org/workgroup/dita-lightweight-dita/members/action_item.php?action_item_id=3984).
 
-## Agenda, 15 April 2024
+## Agenda, 13 May 2024
 
 **Regrets:** 
 

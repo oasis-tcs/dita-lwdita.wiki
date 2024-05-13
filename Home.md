@@ -17,8 +17,9 @@ The LwDITA Subcommittee (SC) meets every second Monday at 1 PM - 2 PM ET. Meetin
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita-lwdita/wiki/Action-Items).
 
-1. **Still issuesdue to relaunch of OASIS services?**
+1. **Still issues due to relaunch of OASIS services?**
 
+1. **Organization of items on GitHub and new SC home page at OASIS**
 
 
 ## Helpful Links

@@ -9,16 +9,16 @@ The LwDITA Subcommittee (SC) meets every second Monday at 1 PM - 2 PM ET. Meetin
 **Regrets:** 
 
 1. **Approve minutes from previous business meetings**
-   * Upload of last meeting minutes pending, because of OASIS relaunch.
+   * 2024-04-15 https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71821&wg_id=4bc026de-3506-4f7d-8d26-018dc7d3f48e (Giffin)
+   * 2024-03-18 https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=71820&wg_id=4bc026de-3506-4f7d-8d26-018dc7d3f48e (Giffin)
 
 1. **Announcements**
 
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita-lwdita/wiki/Action-Items).
 
-1. **Changes due to relaunch of OASIS services**
+1. **Still issuesdue to relaunch of OASIS services?**
 
-1. **Report from ConVEx Minneapolis**
 
 
 ## Helpful Links

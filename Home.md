@@ -9,7 +9,7 @@ The LwDITA Subcommittee (SC) meets every second Monday at 1 PM - 2 PM ET. Meetin
 **Regrets:** 
 
 1. **Approve minutes from previous business meeting**
-   * 2024-08-05 ttps://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72093&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9 (Giffin)
+   * 2024-08-05 [https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72093&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9[(https://groups.oasis-open.org/higherlogic/ws/public/document?document_id=72093&wg_id=c2c11e3a-c9cd-43d9-840b-018dc7cd5db9) (Giffin)
 
 1. **Announcements**
 

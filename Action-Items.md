@@ -1,4 +1,9 @@
 # Current action items
+
+ * **14 October 2024**
+   * \[Spec\] Fix keydefs with links to current spec drafts (Frank)
+
+
  * **26 June 2023**
    * Collect information sources and discussion forums on LwDITA (Dana) **IN PROGRESS**
  * **30 October 2023**

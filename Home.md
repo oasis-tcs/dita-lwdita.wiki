@@ -13,7 +13,7 @@ The LwDITA Subcommittee (SC) meets every second Monday at 1 PM - 2 PM ET. Meetin
 
 1. **Announcements**
 
-1. **DITA Europe and DITA-OT Day 2025"
+1. **DITA Europe and DITA-OT Day 2025**
 
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita-lwdita/wiki/Action-Items).

@@ -4,7 +4,7 @@ This is the official wiki for the OASIS Lightweight DITA SC, a subcommittee of t
 
 The LwDITA Subcommittee (SC) meets every second Monday at 1 PM - 2 PM ET. Meetings are open to members and observers of the LwDITA SC. The LwDITA SC meets on a Teams call. For details, please consult the OASIS calendar entry.
 
-## Agenda, 14 April2025
+## Agenda, 14 April 2025
 
 **Regrets:** Dana Aubin 
 

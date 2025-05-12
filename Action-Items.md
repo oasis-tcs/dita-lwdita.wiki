@@ -1,5 +1,8 @@
 # Current action items
 
+ * **14 April 2025**
+   *  Contact OASIS to ask for an official location for publishing purposes (Frank) 
+
  * **14 October 2024**
    * \[Spec\] Fix keydefs with links to current spec drafts (Frank)
 

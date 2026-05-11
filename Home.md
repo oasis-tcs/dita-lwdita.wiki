@@ -4,7 +4,7 @@ This is the official wiki for the OASIS Lightweight DITA SC, a subcommittee of t
 
 The LwDITA Subcommittee (SC) meets every second Monday at 1 PM - 2 PM ET. Meetings are open to members and observers of the LwDITA SC. The LwDITA SC meets on a Teams call. For details, please consult the OASIS calendar entry.
 
-## Agenda, 11 May 2026 (in progress)
+## Agenda, 11 May 2026
 
 **Regrets:** 
 
@@ -16,7 +16,8 @@ The LwDITA Subcommittee (SC) meets every second Monday at 1 PM - 2 PM ET. Meetin
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita-lwdita/wiki/Action-Items).
 
-1. **Report back from ConVEx 2026 and Information Energy**
+1. **Changes in Spec Production**
+   * See [TC Meeting Minutes](https://groups.oasis-open.org/discussion/dita-tc-minutes-28-april-2026-uploaded#bmc429f7b0-2ebb-4cb5-8b49-e19a433c20ee)
 
 
 ## Helpful Links

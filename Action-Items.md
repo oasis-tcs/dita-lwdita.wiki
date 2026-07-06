@@ -1,5 +1,10 @@
 # Current action items
 
+contact Robert to see if possible to add checks for 2.0 compliance for lwDITA spec
+
+ * **11 May 2026**
+   *  Contact Robert Anderson to see if it is possible to add checks for 2.0 compliance for LwDITA spec (Frank)
+
  * **14 April 2025**
    *  Contact OASIS to ask for an official location for publishing purposes (Frank) 
 

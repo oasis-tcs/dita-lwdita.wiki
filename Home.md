@@ -4,18 +4,21 @@ This is the official wiki for the OASIS Lightweight DITA SC, a subcommittee of t
 
 The LwDITA Subcommittee (SC) meets every second Monday at 1 PM - 2 PM ET. Meetings are open to members and observers of the LwDITA SC. The LwDITA SC meets on a Teams call. For details, please consult the OASIS calendar entry.
 
-## Agenda, 6 July 2026
+## Agenda, 17 August 2026
 
 **Regrets:** 
 
 1. **Approve minutes from previous business meeting**
-   * [2026-05-11](https://groups.oasis-open.org/discussion/lwdita-sc-minutes-11-may-2026-uploaded) (Aubin, 2026-05-11)
+   * [2026-07-06](https://groups.oasis-open.org/discussion/lwdita-sc-minutes-06-july-2026-uploaded) (Aubin, 2026-07-06)
 
 1. **Announcements**
 
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita-lwdita/wiki/Action-Items).
 
+1. Report from **Balisage**
+
+1. A New International Organization for XML
 
 ## Helpful Links
 

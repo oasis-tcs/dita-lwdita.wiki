@@ -16,7 +16,7 @@ The LwDITA Subcommittee (SC) meets every second Monday at 1 PM - 2 PM ET. Meetin
 1. **Action items**
    * See [Current action items](https://github.com/oasis-tcs/dita-lwdita/wiki/Action-Items).
 
-1. **"IOXML" - Current Activities*
+1. **"IOXML" - Current Activities**
 
 1. **Lavacon / tcworld Conferences**
 
